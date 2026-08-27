@@ -2,11 +2,6 @@
 
 A simple habit tracking app that helps you build and maintain daily habits through streak tracking and positive encouragement.
 
-## Team Members
-- [Your Name] - [Your ID]
-- [Member 2 Name] - [Member 2 ID]
-- [Member 3 Name] - [Member 3 ID]
-
 ## What It Does
 GrowH lets you create daily habits, track your progress, and build streaks. It's designed to be simple and encouraging rather than overwhelming.
 
